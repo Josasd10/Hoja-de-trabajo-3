@@ -1,0 +1,73 @@
+2026.02.12 14:58:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.02.12 14:58:25 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:26 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java
+2026.02.12 14:58:26 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:26 WARN  no build tool detected in workspace 'C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.02.12 14:58:27 WARN  Build server is not auto-connectable.
+2026.02.12 14:58:26 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java
+2026.02.12 14:58:28 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/Hoja-de-trabajo-3/Generador%20de%20número.java. Output:
+
+2026.02.12 14:58:28 INFO  time: code lens generation in 1.16s
+2026.02.12 14:58:50 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java
+2026.02.12 14:58:50 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:50 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:52 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:52 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:58:52 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:59:04 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java
+2026.02.12 14:59:04 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 14:59:04 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 15:00:09 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:00:09 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/File%20manager.java. Output:
+
+2026.02.12 15:00:09 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:09 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:00:09 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:09 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/File%20manager.java. Output:
+
+2026.02.12 15:00:09 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:10 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:12 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:14 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:17 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:42 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java
+2026.02.12 15:00:42 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/Sorts.java. Output:
+
+2026.02.12 15:00:42 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java. Using fallback presentation compiler.
+2026.02.12 15:00:42 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java
+2026.02.12 15:00:42 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/Sorts.java. Output:
+
+2026.02.12 15:00:42 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java. Using fallback presentation compiler.
+2026.02.12 15:00:46 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:00:46 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:49 WARN  no build target for: c:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java
+2026.02.12 15:00:49 INFO  no build target found for c:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 15:00:49 INFO  no build target found for c:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 15:00:51 INFO  no build target found for c:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Hoja-de-trabajo-3\Generador de número.java. Using fallback presentation compiler.
+2026.02.12 15:00:51 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:00:51 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:57 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:00:57 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:00:59 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java
+2026.02.12 15:00:59 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Sorts.java. Using fallback presentation compiler.
+2026.02.12 15:01:00 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java
+2026.02.12 15:01:00 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:01:03 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:01:03 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:01:03 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:01:05 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\File manager.java. Using fallback presentation compiler.
+2026.02.12 15:01:32 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Radixsort.java
+2026.02.12 15:01:32 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/Radixsort.java. Output:
+
+2026.02.12 15:01:32 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Radixsort.java. Using fallback presentation compiler.
+2026.02.12 15:01:32 WARN  no build target for: C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Radixsort.java
+2026.02.12 15:01:32 WARN  Running javac-semanticdb failed for file:///C:/Users/joses/OneDrive/Desktop/estructura%20de%20datos/Hoja%20de%20trabajo3/Radixsort.java. Output:
+
+2026.02.12 15:01:32 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Radixsort.java. Using fallback presentation compiler.
+2026.02.12 15:01:50 INFO  no build target found for C:\Users\joses\OneDrive\Desktop\estructura de datos\Hoja de trabajo3\Radixsort.java. Using fallback presentation compiler.
