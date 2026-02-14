@@ -8,50 +8,68 @@ public class Main {
         int maxSize = 3000;
         String filename = "numbers.txt";
 
-        // Generar archivo
         Integer[] numbers = NumberGenerator.generateRandomNumbers(maxSize);
         FileManager.saveToFile(numbers, filename);
 
+        int steps = ((maxSize - 10) / 500) + 1;
+
+        int[] sizes = new int[steps];
+
+        long[] gnomeTimes = new long[steps];
+        long[] mergeTimes = new long[steps];
+        long[] quickTimes = new long[steps];
+        long[] selectionTimes = new long[steps];
+        long[] radixTimes = new long[steps];
+
+        long[] gnomeOrderedTimes = new long[steps];
+        long[] mergeOrderedTimes = new long[steps];
+        long[] quickOrderedTimes = new long[steps];
+        long[] selectionOrderedTimes = new long[steps];
+        long[] radixOrderedTimes = new long[steps];
+
+        int index = 0;
+
         for (int size = 10; size <= maxSize; size += 500) {
 
+            sizes[index] = size;
             Integer[] data = Arrays.copyOf(numbers, size);
 
-            // GNOME
-            Integer[] copy1 = data.clone();
-            long start = System.nanoTime();
-            Sorts.gnomeSort(copy1);
-            long end = System.nanoTime();
-            System.out.println("Gnome " + size + ": " + (end - start));
+            // DESORDENADO
+            gnomeTimes[index] = measure(() -> Sorts.gnomeSort(data.clone()));
+            mergeTimes[index] = measure(() -> Sorts.mergeSort(data.clone()));
+            quickTimes[index] = measure(() -> Sorts.quickSort(data.clone()));
+            selectionTimes[index] = measure(() -> Sorts.selectionSort(data.clone()));
+            radixTimes[index] = measure(() -> RadixSort.radixSort(data.clone()));
 
-            // MERGE
-            Integer[] copy2 = data.clone();
-            start = System.nanoTime();
-            Sorts.mergeSort(copy2);
-            end = System.nanoTime();
-            System.out.println("Merge " + size + ": " + (end - start));
+            // ORDENADO
+            Integer[] ordered = data.clone();
+            Arrays.sort(ordered);
 
-            // QUICK
-            Integer[] copy3 = data.clone();
-            start = System.nanoTime();
-            Sorts.quickSort(copy3);
-            end = System.nanoTime();
-            System.out.println("Quick " + size + ": " + (end - start));
+            gnomeOrderedTimes[index] = measure(() -> Sorts.gnomeSort(ordered.clone()));
+            mergeOrderedTimes[index] = measure(() -> Sorts.mergeSort(ordered.clone()));
+            quickOrderedTimes[index] = measure(() -> Sorts.quickSort(ordered.clone()));
+            selectionOrderedTimes[index] = measure(() -> Sorts.selectionSort(ordered.clone()));
+            radixOrderedTimes[index] = measure(() -> RadixSort.radixSort(ordered.clone()));
 
-            // SELECTION
-            Integer[] copy4 = data.clone();
-            start = System.nanoTime();
-            Sorts.selectionSort(copy4);
-            end = System.nanoTime();
-            System.out.println("Selection " + size + ": " + (end - start));
-
-            // RADIX
-            Integer[] copy5 = data.clone();
-            start = System.nanoTime();
-            RadixSort.radixSort(copy5);
-            end = System.nanoTime();
-            System.out.println("Radix " + size + ": " + (end - start));
-
-            System.out.println("----------------------");
+            System.out.println("Tamaño " + size + " procesado.");
+            index++;
         }
+
+        // 🔥 AQUÍ SE CONECTA CON EXCEL
+        ExcelExporter.exportFullResults(
+                sizes,
+                gnomeTimes, mergeTimes, quickTimes, selectionTimes, radixTimes,
+                gnomeOrderedTimes, mergeOrderedTimes, quickOrderedTimes,
+                selectionOrderedTimes, radixOrderedTimes
+        );
+
+        System.out.println("Excel generado correctamente.");
+    }
+
+    private static long measure(Runnable algorithm) {
+        long start = System.nanoTime();
+        algorithm.run();
+        long end = System.nanoTime();
+        return end - start;
     }
 }
